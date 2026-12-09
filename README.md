@@ -1,8 +1,8 @@
 # Exp-9-IMPLEMENTATION-OF-EROSION-AND-DILATION
 
-## Name: ELAKYA L
+## Name: Varshini K M
 
-## Reg No: 212225230066
+## Reg No: 212225240179
 
 ## Aim
 
